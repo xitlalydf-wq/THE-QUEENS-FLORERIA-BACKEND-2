@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Administrador | The Queens</title>
+    <link rel="stylesheet" href="/public/CSS/admin-dashboard.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="admin-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="admin-sidebar">
+            <div class="admin-brand">
+                <h2>THE QUEENS</h2>
+                <p>Panel Administrador</p>
+            </div>
+
+            <nav class="admin-menu">
+<a href="admin-dashboard.html" class="active">Dashboard</a>
+<a href="admin-productos.html">Productos</a>
+<a href="admin-pedidos.html">Pedidos</a>
+<a href="admin-clientes.html">Clientes</a>
+<a href="admin-categorias.html">Categorías</a>
+<a href="admin-inventario.html">Inventario</a>
+<a href="admin-mensajes.html">Mensajes</a>
+<a href="admin-configuracion.html">Configuración</a>
+<a href="../inicio.html">Volver a la tienda</a>
+</nav>
+             
+
+        </aside>
+
+        <!-- MAIN -->
+        <main class="admin-main">
+
+            <!-- TOPBAR -->
+            <header class="admin-topbar">
+                <div>
+                    <p class="admin-subtitle">Administración</p>
+                    <h1>Dashboard</h1>
+                </div>
+
+                <div class="admin-user">
+                    <span>Administrador</span>
+                </div>
+            </header>
+
+            <!-- CARDS -->
+            <section class="admin-cards">
+                <div class="admin-card">
+                    <h3>Productos totales</h3>
+                    <p id="stat-total-productos">—</p>
+                </div>
+
+                <div class="admin-card">
+                    <h3>Pedidos totales</h3>
+                    <p id="stat-total-pedidos">—</p>
+                </div>
+
+                <div class="admin-card">
+                    <h3>Pedidos últimos 30 días</h3>
+                    <p id="stat-pedidos-recientes">—</p>
+                </div>
+
+                <div class="admin-card">
+                    <h3>Ingresos totales</h3>
+                    <p id="stat-ingresos">—</p>
+                </div>
+            </section>
+
+            <!-- TABLA PEDIDOS -->
+            <section class="admin-section">
+                <div class="section-header">
+                    <h2>Pedidos recientes</h2>
+                    <button id="view-all-orders">Ver todos</button>
+                </div>
+
+                <div class="table-box">
+                    <table id="recent-orders-table">
+                        <thead>
+                            <tr>
+                                <th>ID Pedido</th>
+                                <th>Cliente</th>
+                                <th>Total</th>
+                                <th>Fecha</th>
+                                <th>Estado</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- STOCK -->
+            <section class="admin-section">
+                <div class="section-header">
+                    <h2>Productos con poco stock</h2>
+                    <button id="manage-inventory">Gestionar inventario</button>
+                </div>
+
+                <div class="stock-list" id="low-stock-list">
+                    <!-- Los productos con poco stock se cargan dinámicamente -->
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+    <script src="/public/js/admin-dashboard.js"></script>
+<!--Probando 123-->
+
+</body>
+</html>

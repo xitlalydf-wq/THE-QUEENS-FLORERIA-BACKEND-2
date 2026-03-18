@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagos | The Queens</title>
+    <link rel="stylesheet" href="/public/CSS/pago.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <header class="topbar">
+        <div class="brand">THE QUEENS</div>
+
+        <nav class="menu">
+            <a href="/inicio.html">INICIO</a>
+            <a href="/productos/ramos.html">RAMOS</a>
+            <a href="/productos/decorativos.html">ARREGLOS</a>
+            <a href="/productos/accesorios.html">ACCESORIOS</a>
+            <a href="/sobre-nosotros.html">SOBRE NOSOTROS</a>
+            <a href="/contacto.html">CONTACTO</a>
+        </nav>
+
+        <div class="icons">
+            <a href="#">
+                <img src="/images/usuario.png" alt="Usuario">
+            </a>
+
+            <a href="/Compras/carrito.html">
+                <img src="/images/carrito.png" alt="Carrito">
+            </a>
+        </div>
+    </header>
+
+    <main class="pagos-page">
+
+        <section class="pagos-hero">
+            <p class="pagos-subtitle">Confirmación de compra</p>
+            <h1 class="pagos-title">Generar Ticket de Compra</h1>
+            <p class="pagos-text">
+                Confirma tu dirección, revisa tu pedido y sube el comprobante de pago
+                para generar tu ticket de compra.
+            </p>
+        </section>
+
+        <section class="pagos-layout">
+
+            <div class="ticket-form-card">
+                <div class="cart-summary">
+                    <h3>Resumen del Carrito</h3>
+
+                    <div class="cart-item">
+                        <span>Ramo de Rosas</span>
+                        <span>$25.00</span>
+                    </div>
+
+                    <div class="cart-item">
+                        <span>Decoración Floral</span>
+                        <span>$15.00</span>
+                    </div>
+
+                    <div class="cart-total">
+                        Total: $40.00
+                    </div>
+
+                    <p class="cart-note">
+                        *Estos datos se cargarán automáticamente desde el carrito en futuras actualizaciones.
+                    </p>
+                </div>
+
+                <form id="ticketForm" class="ticket-form">
+                    <div class="form-group">
+                        <label for="direccion">Dirección de Entrega</label>
+                        <textarea id="direccion" name="direccion" rows="4" required placeholder="Confirme o actualice su dirección"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="metodo">Método de Pago</label>
+                        <select id="metodo" name="metodo" disabled>
+                            <option value="transferencia" selected>Transferencia Bancaria</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="comprobante">Subir Comprobante de Depósito</label>
+                        <input type="file" id="comprobante" name="comprobante" accept="image/*" required>
+                    </div>
+
+                    <div class="whatsapp-option">
+                        <input type="checkbox" id="whatsapp" name="whatsapp" checked>
+                        <label for="whatsapp">Enviar ticket y comprobante por WhatsApp</label>
+                    </div>
+
+                    <button type="submit" class="btn-generate">Generar Ticket</button>
+                </form>
+
+                <div class="ticket-info">
+                    <p>
+                        Al enviar, se generará un ticket con los detalles de tu pedido y
+                        recibirás confirmación por WhatsApp.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const form = document.getElementById('ticketForm');
+
+        if (form) {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+
+                const whatsappChecked = document.getElementById('whatsapp').checked;
+                const comprobante = document.getElementById('comprobante').files[0];
+
+                let message = '¡Ticket generado exitosamente!';
+                if (comprobante) {
+                    message += ' Comprobante subido correctamente.';
+                }
+                if (whatsappChecked) {
+                    message += ' Se enviará por WhatsApp.';
+                }
+
+                alert(message);
+            });
+        }
+    });
+    </script>
+<!--Probando 123-->
+
+</body>
+</html>

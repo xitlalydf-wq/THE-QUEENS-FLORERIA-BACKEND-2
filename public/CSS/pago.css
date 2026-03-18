@@ -1,0 +1,274 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #f6f1f0;
+    font-family: 'Poppins', sans-serif;
+    color: #4b3b3f;
+}
+
+/* NAVBAR */
+.topbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:20px 60px;
+    background:#f6f1f0;
+}
+
+.brand{
+    font-family:'Cormorant Garamond', serif;
+    letter-spacing:3px;
+    font-size:18px;
+    color:#b76e79;
+}
+
+.menu{
+    display:flex;
+    gap:40px;
+}
+
+.menu a{
+    text-decoration:none;
+    font-family:'Poppins', sans-serif;
+    font-size:14px;
+    letter-spacing:2px;
+    color:#4b3b3f;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    color:#b76e79;
+}
+
+.icons{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.icons img{
+    width:20px;
+    height:20px;
+    object-fit:contain;
+}
+
+/* CONTENIDO */
+.pagos-page{
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 0 80px;
+}
+
+.pagos-hero{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.pagos-subtitle{
+    font-size:14px;
+    letter-spacing:4px;
+    text-transform:uppercase;
+    color:#c08f98;
+    margin-bottom:12px;
+}
+
+.pagos-title{
+    font-family:'Cormorant Garamond', serif;
+    font-size:60px;
+    font-weight:600;
+    color:#4b3b3f;
+    margin:0 0 16px;
+}
+
+.pagos-text{
+    max-width:750px;
+    margin:0 auto;
+    line-height:1.8;
+    color:#6b555a;
+    font-size:16px;
+}
+
+/* LAYOUT */
+.pagos-layout{
+    display:flex;
+    justify-content:center;
+}
+
+.ticket-form-card{
+    width:100%;
+    max-width:700px;
+    background:#fffdfc;
+    border-radius:30px;
+    padding:35px;
+    box-shadow:0 12px 30px rgba(191, 154, 162, 0.10);
+}
+
+/* RESUMEN */
+.cart-summary{
+    background:#f9f3f4;
+    border-radius:24px;
+    padding:28px;
+    margin-bottom:30px;
+}
+
+.cart-summary h3{
+    font-family:'Cormorant Garamond', serif;
+    font-size:34px;
+    color:#4b3b3f;
+    margin:0 0 22px;
+    text-align:center;
+}
+
+.cart-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px 0;
+    border-bottom:1px solid #eadfe1;
+    color:#6b555a;
+    font-size:15px;
+}
+
+.cart-total{
+    text-align:right;
+    font-size:22px;
+    font-weight:700;
+    color:#b76e79;
+    margin-top:18px;
+}
+
+.cart-note{
+    font-size:12px;
+    color:#9b858a;
+    margin-top:15px;
+    text-align:center;
+}
+
+/* FORM */
+.ticket-form{
+    display:flex;
+    flex-direction:column;
+    gap:22px;
+}
+
+.form-group{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.form-group label{
+    font-size:14px;
+    font-weight:500;
+    color:#6b555a;
+}
+
+.form-group textarea,
+.form-group select,
+.form-group input[type="file"]{
+    width:100%;
+    padding:16px 18px;
+    border:1px solid #ead7db;
+    border-radius:18px;
+    background:#fdf8f8;
+    font-family:'Poppins', sans-serif;
+    font-size:14px;
+    color:#4b3b3f;
+    box-sizing:border-box;
+    outline:none;
+}
+
+.form-group textarea:focus,
+.form-group select:focus,
+.form-group input[type="file"]:focus{
+    border-color:#c8959d;
+}
+
+/* CHECKBOX */
+.whatsapp-option{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:14px;
+    color:#4b3b3f;
+}
+
+.whatsapp-option input{
+    accent-color:#b76e79;
+}
+
+/* BOTON */
+.btn-generate{
+    border:none;
+    background:#b88a93;
+    color:#fff;
+    padding:16px 22px;
+    border-radius:999px;
+    font-size:15px;
+    font-family:'Poppins', sans-serif;
+    cursor:pointer;
+    transition:0.3s ease;
+}
+
+.btn-generate:hover{
+    background:#9f717b;
+}
+
+/* INFO */
+.ticket-info{
+    margin-top:24px;
+    background:#f9f3f4;
+    padding:18px 20px;
+    border-radius:18px;
+}
+
+.ticket-info p{
+    margin:0;
+    font-size:14px;
+    color:#6b555a;
+    line-height:1.7;
+    text-align:center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px){
+    .pagos-title{
+        font-size:48px;
+    }
+
+    .menu{
+        gap:24px;
+    }
+}
+
+@media (max-width: 700px){
+    .topbar{
+        padding:18px 20px;
+        flex-wrap:wrap;
+        gap:15px;
+    }
+
+    .menu{
+        width:100%;
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    .icons{
+        width:100%;
+        justify-content:center;
+    }
+
+    .ticket-form-card{
+        padding:24px;
+    }
+
+    .pagos-title{
+        font-size:40px;
+    }
+
+    .cart-summary h3{
+        font-size:28px;
+    }
+}
